@@ -1,0 +1,11 @@
+{
+	"namespace": "GatherPress_Event_Status",
+	"base_dir": ".",
+	"wiki_directory": "docs/developer/hooks",
+	"github_blob_url": "https://github.com/carstingaxion/gatherpress-event-status/blob/main/",
+	"exclude_dirs": [
+		"vendor",
+		"test"
+	],
+	"github_wiki": false
+}

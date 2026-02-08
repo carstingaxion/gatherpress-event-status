@@ -1,0 +1,86 @@
+
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Editor-specific adjustments for the event status block.
+ */
+
+/**
+ * Editor Block Container
+ *
+ * Ensures proper spacing and visibility in the editor context.
+ */
+.wp-block-gatherpress-event-status {
+	margin: 1.5rem 0;
+
+	/**
+	 * Selected State
+	 *
+	 * Adds a subtle border when the block is selected.
+	 */
+	&.is-selected {
+
+		.event-status {
+			outline: 2px solid #007cba;
+			outline-offset: 2px;
+		}
+	}
+}
+
+/**
+ * Editor Placeholder Styles
+ *
+ * Styling for the placeholder component shown when the block
+ * is not on a GatherPress event post type.
+ */
+.wp-block-gatherpress-event-status {
+
+	.components-placeholder {
+		min-height: 200px;
+		padding: 2rem;
+
+		&__label {
+			font-weight: 600;
+			margin-bottom: 0.5rem;
+		}
+
+		&__instructions {
+			color: #757575;
+			margin-top: 0.5rem;
+		}
+	}
+}
+
+/**
+ * Event Status Preview in Editor
+ *
+ * Additional visual cues for the editor to distinguish
+ * from the front-end view.
+ */
+.event-status {
+
+	/**
+	 * Editor-specific border styling
+	 *
+	 * Makes the block more prominent in the editor.
+	 */
+	.editor-styles-wrapper & {
+		border: 1px dashed rgba(0, 0, 0, 0.1);
+	}
+
+	/**
+	 * Hover state in editor
+	 *
+	 * Provides visual feedback when hovering over the block.
+	 */
+	.editor-styles-wrapper &:hover {
+		box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+	}
+}
+
+
+// .block-editor-block-list__block {
+// 	.type-gatherpress_event:has(.event-status-wrapper.is-style-overlay){
+// 		position: relative;
+// 	}
+// }
